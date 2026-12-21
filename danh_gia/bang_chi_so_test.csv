@@ -1,0 +1,2 @@
+﻿Mô hình,Accuracy,Precision,Recall,F1-score,Dự đoán đúng không bệnh,Báo động giả,Bỏ sót bệnh,Dự đoán đúng có bệnh
+"SVM (RBF Kernel, C=50) – Tập Test (80 mẫu)",98.75%,100.00%,98.00%,98.99%,30,0,1,49
