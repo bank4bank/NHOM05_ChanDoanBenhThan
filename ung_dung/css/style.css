@@ -390,3 +390,132 @@ a.home-card-link {
     margin-top: -7px;
     line-height: 1.4;
 }
+/* ===== THANH ĐIỀU HƯỚNG CHUNG ===== */
+
+.st-key-nhom5_nav [data-testid="stHorizontalBlock"] {
+    display: grid !important;
+    align-items: center !important;
+    grid-template-columns: 2.55fr 1fr 1.95fr 1fr 1fr;
+    gap: 8px !important;
+}
+
+.st-key-nhom5_nav [data-testid="stColumn"] {
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+/* Tên nhóm */
+.st-key-nhom5_nav .nhom5-brand {
+    font-size: clamp(20px, 1.65vw, 22px);
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    top: -8px;
+}
+
+/* Các nút điều hướng */
+.st-key-nhom5_nav div.stButton > button {
+    padding: 8px 3px;
+}
+
+.st-key-nhom5_nav div.stButton > button p {
+    font-size: clamp(16px, 1.32vw, 18px) !important;
+    margin: 0;
+    line-height: 1.25;
+}
+
+/* ===== MÀN HÌNH NHỎ VÀ MÁY TÍNH BẢNG ===== */
+
+@media (max-width: 1090px) {
+
+    .st-key-nhom5_nav [data-testid="stHorizontalBlock"] {
+        grid-template-columns: 1fr 2fr 1fr 1fr;
+    }
+
+    .st-key-nhom5_nav [data-testid="stColumn"]:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .st-key-nhom5_nav .nhom5-brand {
+        text-align: center;
+        top: -8px;
+        font-size: clamp(17px, 5vw, 21px);
+    }
+}
+
+/* ===== GIAO DIỆN ĐIỆN THOẠI ===== */
+
+@media (max-width: 680px) {
+
+    .st-key-nhom5_nav {
+        padding: 8px 4px 6px;
+    }
+
+    .st-key-nhom5_nav [data-testid="stHorizontalBlock"] {
+        grid-template-columns: 1fr 1fr 0.94fr 1.12fr;
+        gap: 2px !important;
+    }
+
+    .st-key-nhom5_nav div.stButton > button {
+        min-height: 46px;
+        padding: 4px 0 !important;
+        gap: 0 !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .st-key-nhom5_nav div.stButton > button p {
+        margin: 0 !important;
+        padding: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    /* Ẩn chữ dài trên điện thoại */
+    .st-key-nhom5_nav :is(
+        .st-key-nav_input,
+        .st-key-nav_model,
+        .st-key-nav_home,
+        .st-key-nav_guide
+    ) button > div {
+        position: absolute;
+        clip-path: inset(50%);
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+    }
+
+    /* Hiển thị tên rút gọn */
+    .st-key-nhom5_nav :is(
+        .st-key-nav_input,
+        .st-key-nav_model,
+        .st-key-nav_home,
+        .st-key-nav_guide
+    ) button::before {
+        font-size: clamp(12px, 3.7vw, 16px);
+        font-weight: 600;
+        white-space: nowrap;
+        color: white;
+    }
+
+    .st-key-nhom5_nav .st-key-nav_home button::before {
+        content: "Trang chủ";
+    }
+
+    .st-key-nhom5_nav .st-key-nav_input button::before {
+        content: "Dự đoán";
+    }
+
+    .st-key-nhom5_nav .st-key-nav_model button::before {
+        content: "Mô hình";
+    }
+
+    .st-key-nhom5_nav .st-key-nav_guide button::before {
+        content: "Hướng dẫn";
+    }
+}
+
+.st-key-nhom5_nav [data-testid="stHorizontalBlock"] {
+    row-gap: 10px !important;
+}
